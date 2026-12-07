@@ -29,7 +29,7 @@ int Product(int Arr[], int iLength)
 
 int main()
 {
-    int iSize = 0, iCnt = 0, iRet = 0, iValue1 = 0, iValue2 = 0;
+    int iSize = 0, iCnt = 0, iRet = 0;
     int *p = NULL;
 
     printf("Enter number of elements\n");
